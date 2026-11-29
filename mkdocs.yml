@@ -51,4 +51,4 @@ extra_javascript:
 
 nav:
   - 首页: index.md
-  - 杂项：others.md
+  - 杂项: others.md
